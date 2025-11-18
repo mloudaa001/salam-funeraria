@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salam Funeraria - Servicios Funerarios Islámicos</title>
+<style>
+:root {
+  --primary: #1a936f; 
+  --secondary: #114b5f;
+  --background: #f4f4f4;
+  --text: #333;
+}
+body {
+  margin:0;
+  font-family:'Segoe UI', Tahoma, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+header {
+  background: var(--secondary);
+  color: white;
+  padding: 1rem;
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+}
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+nav a {
+  color:white;
+  margin-left: 1.5rem;
+  text-decoration:none;
+  font-weight:500;
+}
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1527600471342-944c9a4ef5f5?auto=format&fit=crop&w=1200&q=80');
+  background-size: cover;
+  background-position:center;
+  height: 60vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  text-align:center;
+  position:relative;
+}
+.hero::before {
+  content:'';
+  position:absolute;
+  top:0; left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.6);
+}
+.hero h1 {
+  z-index:1;
+  font-size: 2.5rem;
+  margin:0;
+  max-width:80%;
+}
+.hero p {
+  z-index:1;
+  font-size:1.2rem;
+  margin:1rem 0 2rem;
+  max-width:80%;
+}
+.hero .cta {
+  z-index:1;
+  padding:0.75rem 2rem;
+  background:var(--primary);
+  border:none;
+  border-radius:4px;
+  color:white;
+  font-size:1rem;
+  cursor:pointer;
+  text-decoration:none;
+}
+section {
+  padding:3rem 1rem;
+  max-width:800px;
+  margin:auto;
+}
+section h2 {
+  text-align:center;
+  margin-bottom:1rem;
+  color:var(--secondary);
+}
+.features {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+}
+.feature {
+  flex:1 1 45%;
+  background:white;
+  margin:0.5rem;
+  padding:1.5rem;
+  border-radius:8px;
+  box-shadow:0 2px 4px rgba(0,0,0,0.1);
+}
+.feature h3 {
+  margin-top:0;
+  color:var(--primary);
+}
+.footer {
+  background: var(--secondary);
+  color:white;
+  text-align:center;
+  padding:2rem 1rem;
+}
+.footer a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+@media (max-width:600px) {
+  .features {
+    flex-direction:column;
+  }
+  .feature {
+    margin: 1rem 0;
+  }
+  .hero h1 {
+    font-size:2rem;
+  }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Salam</div>
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#quienes">Quiénes somos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+<section class="hero">
+  <h1>Funerales islámicos dignos y sin complicaciones</h1>
+  <p>Nos encargamos de todo, permitiéndote despedirte en paz y respeto a tus tradiciones.</p>
+  <a href="#contacto" class="cta">Solicitar servicio</a>
+</section>
+<section id="servicios">
+  <h2>Servicios</h2>
+  <div class="features">
+    <div class="feature">
+      <h3>Gestión integral</h3>
+      <p>Coordinamos todos los trámites legales, documentación y logística para entierros y repatriaciones.</p>
+    </div>
+    <div class="feature">
+      <h3>Cumplimiento religioso</h3>
+      <p>Respetamos cada paso de la sharia y la sunnah: lavado ritual, amortajamiento, oración y orientación hacia La Meca.</p>
+    </div>
+    <div class="feature">
+      <h3>Soporte 24/7</h3>
+      <p>Nuestro equipo está disponible en todo momento para responder dudas y acompañarte durante el proceso.</p>
+    </div>
+    <div class="feature">
+      <h3>Transparencia y cercanía</h3>
+      <p>Mostramos los costes con claridad y adaptamos el servicio a tus necesidades familiares y culturales.</p>
+    </div>
+  </div>
+</section>
+<section id="quienes">
+  <h2>Quiénes somos</h2>
+  <p>Somos un equipo de profesionales de la comunidad musulmana con experiencia en servicios funerarios y tecnología. Fundamos Salam para acompañar a las familias en momentos difíciles, integrando la tradición con las herramientas digitales actuales.</p>
+</section>
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>¿Necesitas ayuda inmediata o información sobre nuestros servicios? Escríbenos o llámanos.</p>
+  <p><strong>Teléfono 24h:</strong> <a href="tel:+34123456789">+34 123 456 789</a></p>
+  <p><strong>Email:</strong> <a href="mailto:info@salam.com">info@salam.com</a></p>
+  <p><strong>WhatsApp:</strong> <a href="https://wa.me/34123456789?text=As-salamu%20alaykum,%20necesito%20informaci%C3%B3n%20sobre%20un%20funeral">Enviar mensaje</a></p>
+</section>
+<footer class="footer">
+  <p>&copy; 2025 Salam. Todos los derechos reservados.</p>
+</footer>
+</body>
+</html>
